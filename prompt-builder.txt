@@ -1,0 +1,9 @@
+Builder brief (agent-written; the user's own words are in prompt.txt):
+Build and submit one fee-$0 entry for the make.fun competition
+best-soccer-game-20261207-1600 ("Make the best soccer game", $100, 50 paid
+places, deadline 8 Dec 2026 23:00 WIB): a complete, original, playable
+2D soccer game in game/ (pitch, two goals, two teams, ball, scoreboard,
+clock, match that can end), 4 screenshots of its own code, a public GitHub
+repo Sasikianlarasati/best-soccer-game-20261207-1600-v2, bundle + check 14/14,
+submit with the keen-otter-95 keypair, verify the submission shows the
+right owner, and save the receipt in SUBMISSION.md.
