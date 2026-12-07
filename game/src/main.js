@@ -118,7 +118,7 @@ function frame(dt) {
 
   // Shooting: hold Space to charge, release (or click) to shoot.
   if (controlled && controlled.hasBall) {
-    if (input.shootHeld()) shotCharge = Math.min(1, shotCharge + dt * 1.4);
+    if (input.shootHeld()) shotCharge = Math.min(1, shotCharge + dt * 1.6);
     else if (shotCharge > 0.12) {
       const target = shootTarget(controlled);
       const power = PLAYER.kickPower * (0.55 + 0.45 * shotCharge);

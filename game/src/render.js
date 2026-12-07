@@ -363,12 +363,16 @@ export function render(ctx, world, screen, controlled, time, charge = 0) {
   drawBall(ctx, world.ball, time);
   // Shot-power meter above the controlled player while charging a shot.
   if (charge > 0 && controlled) {
-    const w = 56;
+    const w = 64;
     const x = controlled.x - w / 2;
-    const y = controlled.y - PLAYER.radius - 44;
+    const y = controlled.y - PLAYER.radius - 46;
     ctx.fillStyle = 'rgba(0,0,0,0.6)';
     roundRect(ctx, x - 2, y - 2, w + 4, 12, 6);
     ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.85)';
+    ctx.lineWidth = 1;
+    roundRect(ctx, x - 2, y - 2, w + 4, 12, 6);
+    ctx.stroke();
     ctx.fillStyle = charge < 0.5 ? '#ffd166' : charge < 0.85 ? '#ff9a3d' : '#ff4d2e';
     roundRect(ctx, x, y, w * charge, 8, 4);
     ctx.fill();
